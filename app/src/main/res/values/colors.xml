@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="maker_red">#E53935</color>
+    <color name="maker_dark">#1a1a2e</color>
+    <color name="maker_darker">#0f0f1e</color>
+    <color name="maker_black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="light_gray">#B0B0B0</color>
+</resources>

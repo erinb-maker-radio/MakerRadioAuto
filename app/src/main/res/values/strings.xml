@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Maker Radio</string>
+    <string name="station_name">Maker Radio 94.5 FM</string>
+    <string name="station_tagline">Chico\'s Community Radio</string>
+</resources>

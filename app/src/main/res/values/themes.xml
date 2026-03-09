@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MakerRadio" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/maker_red</item>
+        <item name="colorPrimaryDark">@color/maker_darker</item>
+        <item name="colorAccent">@color/maker_red</item>
+        <item name="android:windowBackground">@color/maker_dark</item>
+        <item name="android:statusBarColor">@color/maker_darker</item>
+    </style>
+</resources>
